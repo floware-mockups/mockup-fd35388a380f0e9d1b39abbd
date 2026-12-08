@@ -1,0 +1,337 @@
+{
+  "title": "Agenda degli eventi culturali",
+  "description": "Gestisci il calendario degli eventi della biblioteca, le iscrizioni e i posti disponibili.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-eventi",
+      "title": "Calendario eventi",
+      "description": "Eventi in programma con date, orari, capienza e disponibilità.",
+      "metrics": [
+        {
+          "label": "Eventi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Iscrizioni totali",
+          "value": "113"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "47"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Categoria",
+        "Posti totali",
+        "Iscritti",
+        "Posti rimasti"
+      ],
+      "rows": [
+        [
+          "14/06/2026",
+          "10:00",
+          "Storie tra le nuvole",
+          "Letture",
+          "24",
+          "18",
+          "6"
+        ],
+        [
+          "15/06/2026",
+          "16:30",
+          "Laboratorio di carta stellare",
+          "Laboratorio",
+          "16",
+          "12",
+          "4"
+        ],
+        [
+          "16/06/2026",
+          "18:00",
+          "Voci dal quartiere immaginario",
+          "Incontro",
+          "30",
+          "22",
+          "8"
+        ],
+        [
+          "17/06/2026",
+          "10:30",
+          "Piccoli esploratori di parole",
+          "Letture",
+          "20",
+          "14",
+          "6"
+        ],
+        [
+          "18/06/2026",
+          "17:00",
+          "Disegnare mondi sommersi",
+          "Laboratorio",
+          "18",
+          "15",
+          "3"
+        ],
+        [
+          "19/06/2026",
+          "18:30",
+          "Racconti al lume di luna",
+          "Incontro",
+          "28",
+          "25",
+          "3"
+        ],
+        [
+          "20/06/2026",
+          "11:00",
+          "Fiabe in valigia",
+          "Letture",
+          "22",
+          "19",
+          "3"
+        ],
+        [
+          "21/06/2026",
+          "16:00",
+          "Costruisci un libro pieghevole",
+          "Laboratorio",
+          "14",
+          "9",
+          "5"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Categoria",
+        "Posti totali",
+        "Iscritti",
+        "Posti rimasti"
+      ]
+    },
+    {
+      "id": "iscrizioni-eventi",
+      "title": "Iscrizioni",
+      "description": "Elenco delle iscrizioni agli eventi con lo stato di conferma.",
+      "metrics": [
+        {
+          "label": "Iscrizioni ricevute",
+          "value": "10"
+        },
+        {
+          "label": "Confermate",
+          "value": "8"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Partecipante",
+        "Evento",
+        "Posti richiesti",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "14/06/2026",
+          "10:00",
+          "Lumo",
+          "Storie tra le nuvole",
+          "2",
+          "Confermata"
+        ],
+        [
+          "14/06/2026",
+          "10:00",
+          "Vela",
+          "Storie tra le nuvole",
+          "1",
+          "Confermata"
+        ],
+        [
+          "15/06/2026",
+          "16:30",
+          "Nubi",
+          "Laboratorio di carta stellare",
+          "2",
+          "Confermata"
+        ],
+        [
+          "15/06/2026",
+          "16:30",
+          "Riva",
+          "Laboratorio di carta stellare",
+          "1",
+          "In attesa"
+        ],
+        [
+          "16/06/2026",
+          "18:00",
+          "Mirtillo",
+          "Voci dal quartiere immaginario",
+          "3",
+          "Confermata"
+        ],
+        [
+          "17/06/2026",
+          "10:30",
+          "Brezza",
+          "Piccoli esploratori di parole",
+          "2",
+          "Confermata"
+        ],
+        [
+          "18/06/2026",
+          "17:00",
+          "Piuma",
+          "Disegnare mondi sommersi",
+          "1",
+          "Confermata"
+        ],
+        [
+          "19/06/2026",
+          "18:30",
+          "Timo",
+          "Racconti al lume di luna",
+          "2",
+          "In attesa"
+        ],
+        [
+          "20/06/2026",
+          "11:00",
+          "Goccia",
+          "Fiabe in valigia",
+          "2",
+          "Confermata"
+        ],
+        [
+          "21/06/2026",
+          "16:00",
+          "Lilla",
+          "Costruisci un libro pieghevole",
+          "1",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Partecipante",
+        "Evento",
+        "Posti richiesti",
+        "Stato"
+      ]
+    },
+    {
+      "id": "sedi-e-sale",
+      "title": "Sale e capienze",
+      "description": "Spazi della biblioteca e capienza prevista per gli appuntamenti culturali.",
+      "metrics": [
+        {
+          "label": "Sale disponibili",
+          "value": "6"
+        },
+        {
+          "label": "Eventi assegnati",
+          "value": "8"
+        },
+        {
+          "label": "Sale da verificare",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Sala",
+        "Capienza",
+        "Referente organizzativo"
+      ],
+      "rows": [
+        [
+          "14/06/2026",
+          "10:00",
+          "Storie tra le nuvole",
+          "Sala Lume",
+          "24",
+          "Lumo"
+        ],
+        [
+          "15/06/2026",
+          "16:30",
+          "Laboratorio di carta stellare",
+          "Sala Vela",
+          "16",
+          "Nubi"
+        ],
+        [
+          "16/06/2026",
+          "18:00",
+          "Voci dal quartiere immaginario",
+          "Salone delle Stagioni",
+          "30",
+          "Riva"
+        ],
+        [
+          "17/06/2026",
+          "10:30",
+          "Piccoli esploratori di parole",
+          "Sala Lume",
+          "20",
+          "Piuma"
+        ],
+        [
+          "18/06/2026",
+          "17:00",
+          "Disegnare mondi sommersi",
+          "Atelier Nube",
+          "18",
+          "Brezza"
+        ],
+        [
+          "19/06/2026",
+          "18:30",
+          "Racconti al lume di luna",
+          "Salone delle Stagioni",
+          "28",
+          "Timo"
+        ],
+        [
+          "20/06/2026",
+          "11:00",
+          "Fiabe in valigia",
+          "Sala Vela",
+          "22",
+          "Goccia"
+        ],
+        [
+          "21/06/2026",
+          "16:00",
+          "Costruisci un libro pieghevole",
+          "Atelier Nube",
+          "14",
+          "Lilla"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Sala",
+        "Capienza",
+        "Referente organizzativo"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
